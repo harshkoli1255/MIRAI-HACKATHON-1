@@ -1,0 +1,312 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins';
+}
+body{
+    height: 100vh;
+    width: 100vw;
+}
+
+nav{
+    width: 100%;
+    height: 69px;
+    border-bottom-right-radius: 5px;
+    border-bottom-left-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(to right bottom, #91c9d7, #3ed2d2);
+    padding: 18px;
+    box-shadow: 0px 0px 15px black
+}
+
+nav span{
+    font-weight: 400;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 23px;
+}
+
+nav select{
+    padding: 13px;
+    width: 141px;
+    font-size: 20px;
+    border: none;
+    background: #fff3;
+    border-radius: 12px;
+    font-family: 'Poppins';
+    font-weight: 500;
+}
+
+nav select:hover{
+    cursor: pointer;
+}
+
+.navSelection{
+    margin-left: 50px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 20px;
+}
+
+nav span:hover{
+    cursor: pointer;
+    color: rgb(53, 50, 224);
+    transition: 0.5s ease;
+}
+
+.searchIcon{
+    margin-right: 50px;
+    width: 30px;
+}
+
+.searchIcon:hover{
+    cursor: pointer;
+}
+.Section-1 span{
+    font-size: 20px;
+}
+#logo{
+    width: 150px;
+}
+
+.Section-1{
+    width: 100%;
+    height: 70px;
+    /* border: 2px solid black; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    margin-top: 11px;
+}
+
+.Section-1 .patientCorner{
+    height: 50px;
+    width: 130px;
+    padding: 5px;
+    background: #fff3;
+    border-radius: 12px;
+    font-family: 'Poppins';
+    font-weight: 500;
+}
+.Section-1 span:hover{
+    cursor: pointer;
+}
+
+.patientCorner:hover{
+    cursor: pointer;
+}
+
+.Section-2{
+    margin: auto;
+    margin-top: 10px;
+    background-color: rgb(62, 202, 202);
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    border-radius: 50px;
+    padding: 5px;
+    height: 80px;
+    width: 960px;
+}
+
+.Section-2 span{
+    font-size: 20px;
+}
+.Section-2 span:hover{
+    color: white;
+    cursor: pointer;
+}
+.bookAppointment,.bookAppointment2icon{
+    width: 40px;
+}
+.bookapointment2icon{
+    width: 40px;
+}
+
+.requestcallback{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 250px;
+}
+
+.bookapointment2{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 240px;
+}
+
+.main{
+    height: 352px;
+    width: 100%;
+    background-repeat: no-repeat;
+    position: relative;
+    margin-top: 20px;
+    background-image: url("assets/backgroundImage.jpeg");
+}
+
+.main h2{
+    content: "Healthcare for Good Today. Tomorrow. Always";
+    font-family: 'Poppins';
+    font-weight: bold;
+    font-size: 25px;
+    position: absolute;
+    color: #150529;
+    text-align: center;
+    top: 20px;
+    left: 30%;
+}
+.searchBar{
+    position: absolute;
+    top: 100px;
+    left: 27%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.searchBar input{
+    width: 700px;
+    height: 70px;
+    padding: 20px;
+    border-radius: 10px;
+    font-size: 20px;
+    font-family: 'Poppins';
+}
+.searchIcon2{
+    position: absolute;
+    right: 20px;
+    top: 16px;
+}
+.searchIcon2:hover{
+    cursor: pointer;
+}
+#searchIcon{
+    width: 35px;
+}
+.searchBar input:focus{
+    border: 3px solid #eef4fc;
+    box-shadow: 0 0 20px #eef4fc;
+}
+
+.mainContent{
+    width: 100%;
+    margin-top: 40px;
+}
+.mainContent h1{
+   text-align: center;
+   font-family: 'Poppins';
+   font-weight: bold;
+   margin-top: 5px;
+}
+
+.section-3{
+    margin-top: 5px;
+    /* border: 2px solid red; */
+    height: 1400px;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    flex-direction: column;
+}
+.row1,.row2{
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+}
+.card{
+    width: 420px;
+    height: 290px;
+    background-color: rgb(226 226 234);
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgb(82, 79, 79);
+    display: flex;
+    justify-content: space-evenly;
+    flex-direction: column;
+    align-items: center;
+}
+.card span{
+    font-weight: bold;
+    font-size: 30px;
+}
+.card p{
+    font-size: 20px;
+    font-weight: 500;
+}
+.images{
+    width: 120px;
+}
+
+.section-4{
+    height: auto;
+    /* border: 2px solid red; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: column;
+}
+
+.child1{
+    display: flex;
+    justify-content: space-around;
+    width: 350px;
+    /* border: 2px solid black; */
+}
+.c1{
+    font-size: 28px;
+    font-weight: bold;
+}
+.c2{
+    font-size: 28px;
+    color: rgb(41, 224, 175);
+}
+.aboutsection-4{
+    /* border: 2px solid black; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+.para{
+    color: rgb(78, 78, 81);
+    margin-top: 10px;
+    width: 90%;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.row3{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    padding: 20px;
+}
+.hcard{
+    margin-top: 20px;
+    height: 480px;
+    width: 380px;
+    padding: 15px;
+    border-top: 4px solid rgb(114, 224, 114);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-direction: column;
+    border-bottom: 1px solid rgb(77, 80, 81);
+    border-left: 1px solid rgb(77, 80, 81);
+    border-right: 1px solid rgb(77, 80, 81);
+    box-shadow: 0 0 15px rgb(163, 163, 166);
+}
+.hcard span{
+    font-weight: bold;
+}
+.hcardicon1,.hcardicon2,.hcardicon3{
+    width: 140px;
+}
+p{
+    font-size: 20px;
+}
